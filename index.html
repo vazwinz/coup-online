@@ -663,6 +663,8 @@ input[type=range]{accent-color:var(--brass);width:100%}
 @keyframes rankOne{from{scale:2.3;opacity:0}to{scale:1;opacity:1}}
 /* antes da virada: prata, num pedestal de segundo lugar (menor); na revelação ele cresce pro tamanho de campeão */
 .cer.t-vice:not(.s5) .cer-pic img{filter:grayscale(1) brightness(.95) contrast(1.08) drop-shadow(0 0 1.5px rgb(214 222 234 / .55))}
+/* na virada a estátua de prata vira ouro */
+.cer.t-vice.s5 .cer-pic img{filter:sepia(.62) saturate(1.8) hue-rotate(-12deg) brightness(1.06)}
 .cer.t-vice .cer-ped{transition:width .6s cubic-bezier(.2,1.5,.4,1),height .6s cubic-bezier(.2,1.5,.4,1)}
 .cer.t-vice:not(.s5) .cer-ped{width:min(58vw,calc(var(--h) * .6),300px);height:clamp(46px,6.2vh,58px)}
 .cer.t-vice:not(.s5) .cer-ped::before{background:linear-gradient(90deg,#5b6068,#dfe3e9 50%,#5b6068)}
